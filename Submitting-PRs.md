@@ -27,6 +27,7 @@ Depending on if commits can be verified on a feature branch or can only be direc
 3. QE adds the `needs-rework` label and a comment about the issue in the associated JIRA ticket
 4. Developer creates a new PR and adds the labels: `bug fix` & `verify on stage`
 5. Developer updates description of new PR to reference the old PR to maintain traceability
+6. Developer merges PR if there are 2 approvals and repeats the process again
 
 ## Releases
 PR titles should be written as following:
