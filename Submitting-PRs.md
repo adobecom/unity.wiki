@@ -9,8 +9,8 @@
 
 ## Labels
 When opening a PR, ensure it has the appropriate labels.
-* Add a product label: `acrobat`, `photoshop`, etc.
-* Add the label `bug` if PR includes bug fixes
+* Add a product label: `acrobat`, `photoshop`, `express`, etc.
+* Add the label `bug fix` if PR includes bug fixes
 
 ## PR Review and Testing Guidelines
 ### Feature branch verification
@@ -24,7 +24,7 @@ When opening a PR, ensure it has the appropriate labels.
 3. QE updates merged PR to add `verified` label and a comment to confirm
 > Issues found on `stage`
 3. QE adds the `needs-rework` label and a comment about the issue in the associated JIRA ticket
-4. Developer creates a new PR and adds the labels: `bug` & `verify on stage`
+4. Developer creates a new PR and adds the labels: `bug fix` & `verify on stage`
 5. Developer updates description of new PR to reference the old PR to maintain traceability
 
 ## Releases
