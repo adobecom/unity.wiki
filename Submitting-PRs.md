@@ -4,9 +4,8 @@
 3. Unity Contributors can send PRs from forks.
 4. Unity Committers can merge approved PRs into any branch besides stage or main.
 5. Unity Admins can merge approved PRs into stage and main.
-6. We recommend the following title format for PR:
-
-`MWPW-xxxx - Summarize changes in 50 characters or less`
+6. We recommend the following title format for PR: `MWPW-xxxx - Summarize changes in 50 characters or less`
+7. Please ensure all PRs have clear descriptions of the changes being committed
 
 ## Labels
 When opening a PR, ensure it has the appropriate labels.
