@@ -19,7 +19,7 @@ When opening a PR, ensure it has the appropriate labels.
 2. QE verifies the changes and then adds `verified` label
 3. Developer merges PR to `stage` branch if there are 2 approvals
 ### Stage branch verification
-1. Developer adds `verify in stage` label and assigns PR to QE
+1. Developer adds `verify on stage` label and assigns PR to QE
 2. Developer merges PR if there are 2 approvals
 > No issues on `stage`
 3. QE updates merged PR to add `verified` label and a comment to confirm
