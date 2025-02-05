@@ -9,7 +9,7 @@
 
 ## Labels
 When opening a PR, ensure it has the appropriate labels.
-* Add a product label: `acrobat`, `photoshop`, `express`, etc.
+* Add a product label: `acrobat`, `photoshop`, `express`, `platform`, etc.
 * Add the label `bug fix` if PR includes bug fixes
 
 ## PR Review and Testing Guidelines
