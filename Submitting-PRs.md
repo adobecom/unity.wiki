@@ -25,7 +25,7 @@ When opening a PR, ensure it has the appropriate labels.
 3. QE updates merged PR to add `verified` label and a comment to confirm
 > Issues found on `stage`
 3. QE adds the `needs-rework` label and a comment about the issue in the associated JIRA ticket
-4. Developer creates a new PR and adds the labels: `bug` & `verify in stage`
+4. Developer creates a new PR and adds the labels: `bug` & `verify on stage`
 5. Developer updates description of new PR to reference the old PR to maintain traceability
 
 ## Releases
