@@ -33,11 +33,8 @@ PR titles should be written as following:
 `[Release] Stage to Main`
 
 In cases where we cannot merge `stage` changes directly into `main` branch:
-1. Create a new branch from `main`
-2. Name of the branch should in this format: `release-vX.Y.Z`
-3. Cherry-pick specific commits from `stage` branch that should be included in the release
-4. Push the new branch and open a PR. PR title should be written as following:
-`[Release] Stage Updates for vX.Y.Z`
-5. Add a label to the PR with the release version: `vX.Y.Z`
-5. Merge the PR into `main` when there are at least 2 approvals
+1. Revert any commits that will not be added into the release batch
+2. Create a PR from `stage` to `main`
+3. Merge release PR to `main` when there are at least 2 approvals
+4. For each reverted commit, re-create PRs to `stage` and merge when there are sufficient approvals
 
