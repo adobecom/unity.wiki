@@ -13,6 +13,7 @@ When opening a PR, ensure it has the appropriate labels.
 * Add the label `bug fix` if PR includes bug fixes
 
 ## PR Review and Testing Guidelines
+Depending on if commits can be verified on a feature branch or can only be directly tested on `stage`, please follow the appropriate process.
 ### Feature branch verification
 1. Assign the PR to QE and add the `needs-verification` label
 2. QE verifies the changes and then adds `verified` label
