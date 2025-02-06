@@ -16,8 +16,13 @@ When opening a PR, ensure it has the appropriate labels.
 Depending on if commits can be verified on a feature branch or can only be directly tested on `stage`, please follow the appropriate process.
 ### Feature branch verification
 1. Assign the PR to QE and add the `needs-verification` label
-2. QE verifies the changes and then adds `verified` label
+> No issues on feature branch
+2. QE verifies the changes, removes the `needs-verification` label, and then adds `verified` label
 3. Developer merges PR to `stage` branch if there are 2 approvals
+> Issues found on feature branch
+2. QE adds a comment in the PR / JIRA ticket and developer updates PR with fixes
+3. QE verifies the changes, removes the `needs-verification` label, and then adds `verified` label
+4. Developer merges PR to `stage` branch if there are 2 approvals
 ### Stage branch verification
 1. Developer adds `verify on stage` label and assigns PR to QE
 2. Developer merges PR if there are 2 approvals
