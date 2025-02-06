@@ -41,6 +41,7 @@ PR titles should be written as following:
 In cases where we cannot merge `stage` changes directly into `main` branch:
 1. Revert any commits that will not be added into the release batch
 2. Create a PR from `stage` to `main`
+3. Ask QE to add `verified` label to the release PR
 3. Merge release PR to `main` when there are at least 2 approvals
 4. For each reverted commit, re-create PRs to `stage` and merge when there are sufficient approvals
 
