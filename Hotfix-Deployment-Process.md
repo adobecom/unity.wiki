@@ -38,7 +38,7 @@ An efficient and well-defined process for deploying hotfixes is essential to del
 3 - Merge Hotfix into `stage` Temporarily for Signed-in User Testing (when applicable)
 > This allows QE to test signed-in scenarios without bringing in unrelated `stage` commits
 >
-> Create a separate feature branch off of `stage` and cherry-pick the hot fix commits into it
+> Create a separate feature branch off of `stage` and cherry-pick the hotfix commits into it
 >
 > Raise a PR of the feature branch to `stage` and **squash and merge** the PR once approved
     
