@@ -58,7 +58,7 @@ An efficient and well-defined process for deploying hotfixes is essential to del
 5 - Create and Merge a PR for the Hotfix into `main`
 > Open a PR from `hotfix/<prev-release-version>` to `main`
 > 
-> Once approved, merge the PR into `main` 
+> Once approved, the Release Manager will merge the PR into `main` 
 >
 > At this point, `main` contains the hotfix and `stage` has reverted it 
 
