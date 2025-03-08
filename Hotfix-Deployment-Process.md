@@ -40,7 +40,7 @@ An efficient and well-defined process for deploying hotfixes is essential to del
 >
 > Create a separate feature branch off of `stage` and cherry-pick the hotfix commits into it
 >
-> Raise a PR of the feature branch to `stage` and **squash and merge** the PR once approved
+> Raise a PR of the feature branch to `stage` and the Release Manager will **squash and merge** the PR once approved
     
     git checkout stage
     git pull origin stage
@@ -53,7 +53,7 @@ An efficient and well-defined process for deploying hotfixes is essential to del
 4 - Revert the Hotfix from `stage` After Testing
 > Once QE has completed testing, revert the hotfix to restore `stage`
 >
-> Create a revert PR while resolving any conflicts if any and **squash and merge** into `stage` once approved
+> Create a revert PR while resolving any conflicts if any and the Release Manager will **squash and merge** into `stage` once approved
 
 5 - Create and Merge a PR for the Hotfix into `main`
 > Open a PR from `hotfix/<prev-release-version>` to `main`
